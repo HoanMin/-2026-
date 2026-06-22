@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>외국어로서의 한국어교육론 - Trắc Nghiệm Ôn Thi Giáo Trình</title>
+    <script>
+      // Sandboxed environments can make window.fetch a read-only getter.
+      // We implement a custom getter/setter patch on window, globalThis, and Window.prototype
+      // so that third-party library assignments (like formdata-polyfill) do not throw errors.
+      (function() {
+        try {
+          var currentFetch = window.fetch;
+          var patch = {
+            get: function() {
+              return currentFetch;
+            },
+            set: function(newValue) {
+              currentFetch = newValue;
+            },
+            configurable: true,
+            enumerable: true
+          };
+
+          // Try defining it directly on window
+          try {
+            Object.defineProperty(window, 'fetch', patch);
+          } catch (e) {
+            console.warn('Failed to define fetch on window directly:', e);
+          }
+
+          // Try defining it on Window.prototype
+          if (typeof Window !== 'undefined' && Window.prototype) {
+            try {
+              Object.defineProperty(Window.prototype, 'fetch', patch);
+            } catch (e) {
+              console.warn('Failed to define fetch on Window.prototype:', e);
+            }
+          }
+
+          // Try defining it on globalThis
+          if (typeof globalThis !== 'undefined') {
+            try {
+              Object.defineProperty(globalThis, 'fetch', patch);
+            } catch (e) {
+              console.warn('Failed to define fetch on globalThis:', e);
+            }
+          }
+        } catch (e) {
+          console.warn('General fetch patch error:', e);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

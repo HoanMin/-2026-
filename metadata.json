@@ -1,0 +1,8 @@
+{
+  "name": "Korean Education Exam Review",
+  "description": "Ứng dụng trắc nghiệm ôn thi môn Giáo trình giáo dục tiếng Hàn như một ngoại ngữ (외국어로서의 한국어교육론) từ tài liệu ôn tập",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
